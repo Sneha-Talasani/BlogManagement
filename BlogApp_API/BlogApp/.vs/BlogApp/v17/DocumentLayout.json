@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|c:\\users\\dell\\downloads\\blogapp\\blogapp\\blogapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|solutionrelative:blogapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|c:\\users\\dell\\downloads\\blogapp\\blogapp\\blogapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|solutionrelative:blogapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|c:\\users\\dell\\downloads\\blogapp\\blogapp\\blogapp\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|solutionrelative:blogapp\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|c:\\users\\dell\\downloads\\blogapp\\blogapp\\blogapp\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|solutionrelative:blogapp\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|c:\\users\\dell\\downloads\\blogapp\\blogapp\\blogapp\\data\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|solutionrelative:blogapp\\data\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|c:\\users\\dell\\downloads\\blogapp\\blogapp\\blogapp\\dtos\\blogupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|solutionrelative:blogapp\\dtos\\blogupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|c:\\users\\dell\\downloads\\blogapp\\blogapp\\blogapp\\dtos\\blogcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502B5997-AE65-4882-976F-469FCAC23647}|BlogApp\\BlogApp.csproj|solutionrelative:blogapp\\dtos\\blogcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlogPost.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\BlogPost.cs",
+              "RelativeDocumentMoniker": "BlogApp\\Models\\BlogPost.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\BlogPost.cs",
+              "RelativeToolTip": "BlogApp\\Models\\BlogPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:58:48.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogPostsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Controllers\\BlogPostsController.cs",
+              "RelativeDocumentMoniker": "BlogApp\\Controllers\\BlogPostsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Controllers\\BlogPostsController.cs",
+              "RelativeToolTip": "BlogApp\\Controllers\\BlogPostsController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:54:36.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlogDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Data\\BlogDbContext.cs",
+              "RelativeDocumentMoniker": "BlogApp\\Data\\BlogDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Data\\BlogDbContext.cs",
+              "RelativeToolTip": "BlogApp\\Data\\BlogDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T17:08:22.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\appsettings.json",
+              "RelativeDocumentMoniker": "BlogApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\appsettings.json",
+              "RelativeToolTip": "BlogApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T17:09:00.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Program.cs",
+              "RelativeDocumentMoniker": "BlogApp\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Program.cs",
+              "RelativeToolTip": "BlogApp\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T17:09:43.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BlogUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\DTOs\\BlogUpdateDto.cs",
+              "RelativeDocumentMoniker": "BlogApp\\DTOs\\BlogUpdateDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\DTOs\\BlogUpdateDto.cs",
+              "RelativeToolTip": "BlogApp\\DTOs\\BlogUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T17:26:03.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlogCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\DTOs\\BlogCreateDto.cs",
+              "RelativeDocumentMoniker": "BlogApp\\DTOs\\BlogCreateDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BlogApp\\BlogApp\\BlogApp\\DTOs\\BlogCreateDto.cs",
+              "RelativeToolTip": "BlogApp\\DTOs\\BlogCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T17:25:07.28Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

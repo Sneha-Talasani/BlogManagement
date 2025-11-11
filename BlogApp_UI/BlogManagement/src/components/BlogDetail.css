@@ -1,0 +1,169 @@
+.blog-detail-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.blog-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.back-link {
+  color: #646cff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.back-link:hover {
+  color: #535bf2;
+}
+
+.blog-detail-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.blog-detail {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog-detail-title-section {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.blog-detail-title-section h1 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+.blog-detail-meta {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.blog-detail-meta .blog-author {
+  font-weight: 500;
+  color: #333;
+}
+
+.blog-detail-content {
+  color: #444;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.blog-detail-content p {
+  margin: 0 0 1.5rem 0;
+}
+
+.blog-detail-content p:last-child {
+  margin-bottom: 0;
+}
+
+.delete-confirmation-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.delete-confirmation-modal {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.delete-confirmation-modal h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.delete-confirmation-modal p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.warning-text {
+  color: #d32f2f !important;
+  font-weight: 500;
+}
+
+.delete-confirmation-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  justify-content: flex-end;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.25rem;
+}
+
+.error {
+  color: #d32f2f;
+}
+
+.error-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .blog-detail-container {
+    padding: 1rem;
+  }
+
+  .blog-detail {
+    padding: 1.5rem;
+  }
+
+  .blog-detail-title-section h1 {
+    font-size: 2rem;
+  }
+
+  .blog-detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .blog-detail-actions {
+    width: 100%;
+  }
+
+  .blog-detail-actions .btn {
+    flex: 1;
+  }
+}
+
